@@ -11,6 +11,8 @@ public class CourseDTO {
     public CourseDTO() {
     }
 
+
+
     public CourseDTO(Long courseId, Long authorId, String title, String description, String status) {
         this.courseId = courseId;
         this.authorId = authorId;
