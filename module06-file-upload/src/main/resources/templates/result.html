@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1 th:text="${message}"></h1>
+    <div th:if="${image != null}">
+        <img th:src="${image}" width="300" height="300">
+    </div>
+
+    <div th:else>
+        <div th:each="img : ${images}">
+            <img th:src="${img}" width="300" height="300">
+        </div>
+    </div>
+</body>
+</html>

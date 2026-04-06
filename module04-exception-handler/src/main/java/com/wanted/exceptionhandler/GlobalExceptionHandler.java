@@ -25,6 +25,13 @@ public class GlobalExceptionHandler {
         return "error/nullPointer";
     }
 
+    @ExceptionHandler(MemberNotFoundException.class)
+    public String globalMemberException(Model model, MemberNotFoundException e) {
+
+        model.addAttribute("key", e);
+
+        return "error/memberNotFound";
+    }
 
 
 
