@@ -1,23 +1,24 @@
-# huggingface 모델을 활용한 pdf 문서 분석 service
-# Service 계층에서 Model을 활용한 비즈니스 로직이 수행된다
+# Hugging Face 모델을 활용한 PDF 문서 분석 Service
+# Service 계층에서 Model 을 활용한 비즈니스 로직이 수행된다.
 
-from transformers import Pipeline, pipeline
+from transformers import Pipeline , pipeline
 from app.models import (
     NER_MODEL_ID,
     SUMMARIZATION_MODEL_ID,
     ZERO_SHOT_MODEL_ID,
     get_pipeline_device
 )
-# 여러 요청이 동시에 들어올 때 같은 모델을 중복 로딩하지 않게 잠글 수 있는 Lock 
-from threading import Lock 
+# 여러 요청이 동시에 들어올 때 같은 모델을 중복 로딩하지 않게
+# 잠글 수 있는 Lock
+from threading import Lock
 from typing import Any
 
-
 # 문서 분석 관련 Service 클래스
-class DocumentAnalysisService:
+class DocumentAnalysisService : 
     """
-    문서 분류, 객체 추출, 요약 기능을 제공하는 클래스
-    모델 3개를 서버 시작과 동시에 적재하는 것이 아닌 각 기능이 처음 호출되는 시점에 1번만 로딩된다.
+    문서 분류 , 개체 추출 , 요약 기능을 제공하는 클래스.
+    모델 3개를 서버 시작 시 동시에 적재하는 것이 아닌
+    각 기능이 처음 호출 되는 시점에 1번만 로딩한다.
     """
     def __init__(self) -> None:
         # None은 아직 모델이 메모리에 로딩되지 않았다는 뜻입니다.

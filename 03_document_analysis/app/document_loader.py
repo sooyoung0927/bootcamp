@@ -11,7 +11,8 @@ MAX_FILE_SIZE = 10 * 1024 * 1024
 # 추출된 글자가 너무 적으면 분석할 수 없는 PDF로 판단합니다.
 MIN_TEXT_LENGTH = 10
 
-# async = 비동기 !
+# sync 동기 / 순서대로 움직임.
+# a == not 비동기 / 별도의 Stack 에서 동작함.
 async def extract_text_from_pdf(file: UploadFile) -> str:
     """업로드된 텍스트 PDF에서 전체 페이지 텍스트를 추출합니다."""
     # 파일명이 None일 수도 있으므로 빈 문자열을 기본값으로 사용합니다.

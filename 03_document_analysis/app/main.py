@@ -1,44 +1,47 @@
 from fastapi import FastAPI , File , Form , HTTPException, UploadFile
+
 from app.models import get_device_name
 from app.schemas import (
-    ClassificationResponse, 
+    ClassificationResponse,
     HealthResponse,
     NerResponse,
     SummarizationResponse
 )
+
 from contextlib import asynccontextmanager
 from app.document_loader import extract_text_from_pdf
 from app.services import DocumentAnalysisService
 
-# 서버 전체에서 하나의 서비스 객체를 공유한다
-# 서버 시작 전과 종료 후에는 None 상태가 된다 
+# 서버 전체에서 하나의 서비스 객체를 공유한다.
+# 서버 시작 전과 종료 후에는 None 상태가 된다.
 document_service : DocumentAnalysisService | None = None
 
-# Spring과 대조
+# Spring 과 대조해서 알면 좋다.
 # @PostConstruct
-# 서버 실행 시 바로 읽어들여야 하는 config 파일 환경 설정 등에 대한 건들을 진행하는 어노테이션
+# 서버 실행 시 바로 읽어들어야 하는 config 파일 환경 설정 등에 대한 것들을
+# 진행하는 어노테이션
 @asynccontextmanager
 async def lifespan(app : FastAPI) :
-    #  서버 생명 주기 동안 서비스 객체를 관리할 수 있다 
+    # 서버 생명 주기 동안 서비스 객체를 관리할 수 있다.
+    # global : 전역
     global document_service
-    
-    # 서버 시작 시 바로 서비스 객체 생성 
-    # 서비스 내부의 ai 모델 로딩은 요청 시 로딩
+
+    # 서버 시작 시 바로 서비스 객체 생성
+    # 서비스 내부의 AI 모델 로딩은 요청 시 로딩
     document_service = DocumentAnalysisService()
-    
-    # yield 키워드 윗쪽은 서버 시작 시 동작
-    yield     # Spring AOP @Around와 비슷하게 동작한다
-    # yield 키워드 아랫쪽은 서버 종료 시 동작
-    
+
+    # yield 키워드 위쪽은 서버 시작 시 동작
+    yield # Spring AOP @Around 와 비슷하게 동작한다.
+    # yield 키워드 아래쪽은 서버 종료 시 동작
     # 서버 종료 시 명시적으로 서비스 객체 None 설정
     document_service = None
-    
 
 app = FastAPI(
-    title ="문서 분석 API",
-    description="PDF 파일을 업로드하여 문서 분류, 추출, 요약을 수행한다 ",
-    
-    # 위에서 작성한 lifespan 함수 등록 
+    title = "문서 분석 API",
+    description = (
+        "PDF 파일을 업로드하여 문서 분류 , 추출 , 요약을 수행한다."
+    ),
+    # 위쪽에 작성한 lifespan 함수 등록
     lifespan=lifespan
 )
 
@@ -227,5 +230,5 @@ async def summarize_document(
     except Exception as error:
         raise HTTPException(
             status_code=500,
-            detail="문서 요약 중 오류가 발생했습니다.",
+            detail=f"문서 요약 중 오류가 발생했습니다.{error}",
         ) from error
