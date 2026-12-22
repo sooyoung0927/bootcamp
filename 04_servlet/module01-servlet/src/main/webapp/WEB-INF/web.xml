@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+    <error-page>
+        <error-code>404</error-code>
+        <location>/showErrorPage</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/showErrorPage</location>
+    </error-page>
+
+    <filter>
+        <filter-name>encoding</filter-name>
+        <filter-class>com.wanted.servlet.i_filter.EncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding-type</param-name>
+            <param-value>text/html; charset=UTF-8</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>encoding</filter-name>
+        <url-pattern>/*</url-pattern>
+        <!--   /* 은 하위 모든 이라는 의미     -->
+    </filter-mapping>
+
+</web-app>
