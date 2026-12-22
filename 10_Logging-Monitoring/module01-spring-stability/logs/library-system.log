@@ -1,0 +1,1504 @@
+2026-04-29 11:03:58.929 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:03:59.004 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 26424 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:03:59.005 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:03:59.008 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:03:59.090 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:03:59.090 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:00.199 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:00.318 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 107 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:00.508 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:00.568 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 19772 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:00.571 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:00.571 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:00.623 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:00.626 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:01.573 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:01.589 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:01.592 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:01.596 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:01.661 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:01.670 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:01.670 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2580 ms
+2026-04-29 11:04:01.744 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:01.777 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 98 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:01.804 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:01.869 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 19200 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:01.869 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:01.871 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:01.921 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:01.927 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:01.927 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:01.998 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:02.059 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:02.528 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:02.578 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:02.819 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:02.825 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:02.899 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:02.910 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:02.948 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:02.963 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:02.969 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:02.971 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:03.036 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:03.040 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:03.048 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:03.050 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2424 ms
+2026-04-29 11:04:03.129 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 26068 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:03.131 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:03.131 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:03.146 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:03.192 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:03.194 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:03.341 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:03.446 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:03.524 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:03.929 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:03.975 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:04.105 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:04.168 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 27636 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:04.169 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:04.170 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:04.185 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:04.195 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:04.198 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:04.219 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:04.219 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:04.229 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:04.238 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:04.243 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:04.243 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:04.263 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:04.269 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 77 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:04.292 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:04.292 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2365 ms
+2026-04-29 11:04:04.308 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:04.335 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:04.338 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:04.338 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:04.338 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:04.343 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:04.360 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:04.366 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:04.368 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:04.368 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:04.379 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:04.388 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:04.393 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:04.395 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:04.401 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:04.521 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:04.595 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:04.643 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:04.884 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:04.983 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:05.019 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:05.019 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:05.048 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:05.072 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 616 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:05.072 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:05.072 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:05.118 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:05.118 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:05.132 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 73 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:05.198 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:05.209 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:05.217 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:05.217 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:05.217 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:05.219 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:05.271 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:05.271 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2077 ms
+2026-04-29 11:04:05.289 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:05.336 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:05.388 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:05.418 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:05.423 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:05.423 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:05.423 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:05.428 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:05.441 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:05.449 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:05.450 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:05.453 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:05.465 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:05.469 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:05.469 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:05.473 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:05.489 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:05.553 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:05.603 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:05.719 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:05.858 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:05.870 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:05.880 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:05.921 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:05.958 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:05.973 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 83 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:06.038 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:06.054 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:06.054 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:06.060 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:06.060 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:06.118 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:06.118 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:06.118 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1899 ms
+2026-04-29 11:04:06.178 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:06.178 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:06.182 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:06.192 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:06.260 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:06.260 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:06.328 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:06.383 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:06.431 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:06.439 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:06.451 [restartedMain] INFO  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-04-29 11:04:06.471 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:06.472 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:06.472 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:06.472 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:06.472 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:06.480 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:06.497 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:06.497 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-29 11:04:06.498 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:06.501 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:06.507 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:06.507 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Started Chap01SpringStabilityApplication in 8.269 seconds (process running for 8.833)
+2026-04-29 11:04:06.517 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:06.519 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:06.520 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:06.525 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:06.710 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:06.735 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:06.760 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:06.832 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:06.848 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:06.860 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:06.860 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:06.860 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:06.891 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:06.901 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:06.909 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1783 ms
+2026-04-29 11:04:06.929 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:06.929 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:06.959 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:06.989 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:06.998 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:07.059 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:07.112 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:07.128 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:07.169 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:07.178 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:07.219 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:07.319 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:07.333 [restartedMain] WARN  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-04-29 11:04:07.341 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:07.343 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:07.343 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:07.343 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:07.348 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:07.355 [restartedMain] WARN  [] [] [] [] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-29 11:04:07.357 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:07.357 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:07.359 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:07.359 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:07.359 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:07.359 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:07.359 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:07.365 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:07.369 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:07.373 [restartedMain] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:07.373 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:07.373 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:07.383 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:07.385 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:07.385 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:07.392 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:07.528 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:07.562 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:07.668 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:07.719 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:07.721 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:07.759 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:07.780 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:07.780 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:07.935 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:07.991 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:08.000 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:08.036 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:08.038 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:08.043 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:08.043 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:08.048 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:08.060 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:08.060 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:08.066 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:08.073 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:08.073 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:08.079 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:08.085 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:08.089 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:08.092 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:08.134 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:08.218 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-29 11:04:08.319 [restartedMain] WARN  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-04-29 11:04:08.339 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:08.347 [restartedMain] WARN  [] [] [] [] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-29 11:04:08.348 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:08.348 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:08.351 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:08.355 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:08.356 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:08.363 [restartedMain] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:08.363 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:08.369 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:08.382 [restartedMain] INFO  [] [] [] [] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-29 11:04:08.398 [restartedMain] ERROR [] [] [] [] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-29 11:04:08.470 [tomcat-shutdown] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-29 11:04:08.473 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:08.475 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:08.475 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:08.475 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:08.478 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:08.483 [SpringApplicationShutdownHook] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:08.483 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:08.483 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:08.549 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:08.600 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:08.782 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:08.943 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:08.948 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:08.972 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:08.977 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:08.978 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:08.978 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:08.988 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:09.002 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:09.002 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:09.008 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:09.010 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:09.010 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:09.018 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:09.018 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:09.027 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:09.029 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:09.078 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:09.148 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:09.325 [restartedMain] INFO  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-04-29 11:04:09.342 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:09.361 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-29 11:04:09.368 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Started Chap01SpringStabilityApplication in 7.099 seconds (process running for 7.648)
+2026-04-29 11:04:09.393 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:09.428 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:09.588 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:09.768 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:09.829 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:09.908 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:09.963 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:10.123 [restartedMain] WARN  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-04-29 11:04:10.138 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:10.138 [restartedMain] WARN  [] [] [] [] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-29 11:04:10.138 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:10.138 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:10.149 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:10.149 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:10.149 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:10.159 [restartedMain] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:10.163 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:10.166 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:10.182 [restartedMain] INFO  [] [] [] [] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-29 11:04:10.199 [restartedMain] ERROR [] [] [] [] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-29 11:04:10.312 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:10.461 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:10.648 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:10.708 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:10.788 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:10.859 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:11.058 [restartedMain] WARN  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2026-04-29 11:04:11.084 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:11.093 [restartedMain] WARN  [] [] [] [] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-29 11:04:11.093 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:11.098 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:11.101 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:11.101 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:11.101 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:11.109 [restartedMain] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:11.117 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:11.118 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:11.130 [restartedMain] INFO  [] [] [] [] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-29 11:04:11.159 [restartedMain] ERROR [] [] [] [] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-29 11:04:12.268 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-29 11:04:12.539 [tomcat-shutdown] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-29 11:04:12.540 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:12.543 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:12.543 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:12.543 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:12.549 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:12.556 [SpringApplicationShutdownHook] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 11:04:12.556 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 11:04:12.558 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-29 11:04:18.800 [background-preinit] INFO  [] [] [] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-04-29 11:04:18.879 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Starting Chap01SpringStabilityApplication using Java 17.0.18 with PID 6932 (C:\Lecture\10_Logging-Monitoring\module01-spring-stability\build\classes\java\main started by user in C:\Lecture\10_Logging-Monitoring\module01-spring-stability)
+2026-04-29 11:04:18.879 [restartedMain] DEBUG [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Running with Spring Boot v3.4.13, Spring v6.2.15
+2026-04-29 11:04:18.879 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - The following 1 profile is active: "dev"
+2026-04-29 11:04:18.949 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-29 11:04:18.949 [restartedMain] INFO  [] [] [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-29 11:04:19.898 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-29 11:04:20.017 [restartedMain] INFO  [] [] [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 100 ms. Found 4 JPA repository interfaces.
+2026-04-29 11:04:21.118 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-29 11:04:21.139 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:21.141 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-29 11:04:21.141 [restartedMain] INFO  [] [] [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-04-29 11:04:21.229 [restartedMain] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-29 11:04:21.229 [restartedMain] INFO  [] [] [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2280 ms
+2026-04-29 11:04:21.303 [restartedMain] DEBUG [] [] [] [] c.o.s.s.l.config.LoggingConfig$1 - Filter 'mdcLoggingFilter' configured for use
+2026-04-29 11:04:21.460 [restartedMain] INFO  [] [] [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-29 11:04:21.531 [restartedMain] INFO  [] [] [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-04-29 11:04:21.599 [restartedMain] INFO  [] [] [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-29 11:04:21.958 [restartedMain] INFO  [] [] [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-29 11:04:21.995 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-29 11:04:22.229 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library user=OHGIRAFFERS
+2026-04-29 11:04:22.234 [restartedMain] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-29 11:04:22.308 [restartedMain] INFO  [] [] [] [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-29 11:04:23.300 [restartedMain] INFO  [] [] [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-29 11:04:23.330 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 11:04:23.333 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 11:04:23.333 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 11:04:23.333 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 11:04:23.349 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_book (
+        available boolean not null,
+        publish_date date not null,
+        stock_quantity integer not null,
+        book_id bigint generated by default as identity,
+        isbn varchar(13) not null unique,
+        author varchar(100) not null,
+        publisher varchar(100) not null,
+        title varchar(200) not null,
+        primary key (book_id)
+    )
+2026-04-29 11:04:23.369 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_loan (
+        fine_amount integer,
+        overdue_days integer,
+        book_id bigint not null,
+        due_date timestamp(6) not null,
+        loan_date timestamp(6) not null,
+        loan_id bigint generated by default as identity,
+        member_id bigint not null,
+        return_date timestamp(6),
+        status enum ('ACTIVE','OVERDUE','RETURNED') not null,
+        primary key (loan_id)
+    )
+2026-04-29 11:04:23.369 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_member (
+        active boolean not null,
+        join_date timestamp(6) not null,
+        member_id bigint generated by default as identity,
+        phone varchar(20),
+        member_name varchar(50) not null,
+        email varchar(100) not null unique,
+        primary key (member_id)
+    )
+2026-04-29 11:04:23.374 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    create table tbl_review (
+        helpful_count integer not null check (helpful_count>=0),
+        rating float(53) not null,
+        verified_purchase boolean not null,
+        book_id bigint not null,
+        created_at timestamp(6) not null,
+        member_id bigint not null,
+        review_id bigint generated by default as identity,
+        updated_at timestamp(6),
+        title varchar(100) not null,
+        content varchar(2000) not null,
+        status enum ('ACTIVE','DELETED','HIDDEN') not null,
+        primary key (review_id),
+        unique (member_id, book_id)
+    )
+2026-04-29 11:04:23.381 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FK963g40utp85k5mww691e4ma6g 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:23.391 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_loan 
+       add constraint FKqtnm703pqo6mnin10corsjsc 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:23.391 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FK6ykodvsh8wis5tfouaxwi9qbc 
+       foreign key (book_id) 
+       references tbl_book
+2026-04-29 11:04:23.396 [restartedMain] DEBUG [] [] [] [] org.hibernate.SQL - 
+    alter table if exists tbl_review 
+       add constraint FKcgs2lvcrlf9x3jtif9sskpx0 
+       foreign key (member_id) 
+       references tbl_member
+2026-04-29 11:04:23.399 [restartedMain] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 11:04:23.859 [restartedMain] INFO  [] [] [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-29 11:04:24.883 [restartedMain] WARN  [] [] [] [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-29 11:04:25.046 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-29 11:04:25.209 [restartedMain] DEBUG [] [] [] [] o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-29 11:04:25.252 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-29 11:04:25.310 [restartedMain] DEBUG [] [] [] [] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-29 11:04:25.360 [restartedMain] INFO  [] [] [] [] o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:library'
+2026-04-29 11:04:25.550 [restartedMain] INFO  [] [] [] [] o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-04-29 11:04:25.569 [restartedMain] INFO  [] [] [] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-29 11:04:25.605 [restartedMain] INFO  [] [] [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-29 11:04:25.619 [restartedMain] INFO  [] [] [] [] c.o.s.Chap01SpringStabilityApplication - Started Chap01SpringStabilityApplication in 7.661 seconds (process running for 8.176)
+2026-04-29 11:07:11.820 [http-nio-8080-exec-7] INFO  [] [] [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-29 11:07:11.820 [http-nio-8080-exec-7] INFO  [] [] [] [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-29 11:07:11.820 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-04-29 11:07:11.820 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-04-29 11:07:11.820 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-04-29 11:07:11.829 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@4bb2b419
+2026-04-29 11:07:11.829 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@3793b3d5
+2026-04-29 11:07:11.830 [http-nio-8080-exec-7] DEBUG [] [] [] [] o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-29 11:07:11.830 [http-nio-8080-exec-7] INFO  [] [] [] [] o.s.web.servlet.DispatcherServlet - Completed initialization in 10 ms
+2026-04-29 11:07:11.839 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:07:11.859 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:07:11.879 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:07:11.895 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:07:11.899 [http-nio-8080-exec-7] ERROR [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:07:12.019 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:07:12.027 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:07:12.060 [http-nio-8080-exec-7] WARN  [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:07:12.062 [http-nio-8080-exec-7] DEBUG [472b19d2] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:07:43.008 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:07:43.008 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:07:43.014 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:07:43.019 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:07:43.022 [http-nio-8080-exec-8] ERROR [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:07:43.024 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:07:43.024 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:07:43.029 [http-nio-8080-exec-8] WARN  [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:07:43.029 [http-nio-8080-exec-8] DEBUG [76b57883] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:07:50.849 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:07:50.849 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:07:50.856 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:07:50.856 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:07:50.856 [http-nio-8080-exec-1] ERROR [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:07:50.859 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:07:50.860 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:07:50.860 [http-nio-8080-exec-1] WARN  [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:07:50.860 [http-nio-8080-exec-1] DEBUG [d1e10f0d] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:08:12.882 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:08:12.882 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:08:12.890 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:08:12.893 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:08:12.893 [http-nio-8080-exec-4] ERROR [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:08:12.893 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:08:12.893 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:08:12.893 [http-nio-8080-exec-4] WARN  [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:08:12.899 [http-nio-8080-exec-4] DEBUG [c75be86a] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:08:14.032 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:08:14.032 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:08:14.032 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:08:14.032 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:08:14.038 [http-nio-8080-exec-7] ERROR [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:08:14.039 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:08:14.039 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:08:14.044 [http-nio-8080-exec-7] WARN  [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:08:14.044 [http-nio-8080-exec-7] DEBUG [f80f7c03] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:08:16.729 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:08:16.737 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:08:16.739 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:08:16.742 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:08:16.742 [http-nio-8080-exec-6] ERROR [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:08:16.745 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:08:16.745 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:08:16.745 [http-nio-8080-exec-6] WARN  [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:08:16.748 [http-nio-8080-exec-6] DEBUG [5f4292f1] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:53:41.511 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/", parameters={}
+2026-04-29 11:53:41.513 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:53:41.514 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:53:41.515 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:53:41.515 [http-nio-8080-exec-7] ERROR [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:53:41.516 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7] and supported [application/json, application/*+json]
+2026-04-29 11:53:41.516 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:53:41.517 [http-nio-8080-exec-7] WARN  [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .]
+2026-04-29 11:53:41.518 [http-nio-8080-exec-7] DEBUG [53288e93] [GET] [/] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:53:42.012 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/", parameters={}
+2026-04-29 11:53:42.013 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:53:42.013 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:53:42.014 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:53:42.014 [http-nio-8080-exec-6] ERROR [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:53:42.016 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7] and supported [application/json, application/*+json]
+2026-04-29 11:53:42.016 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:53:42.017 [http-nio-8080-exec-6] WARN  [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .]
+2026-04-29 11:53:42.018 [http-nio-8080-exec-6] DEBUG [f604e4e2] [GET] [/] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 11:53:42.038 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - GET "/favicon.ico", parameters={}
+2026-04-29 11:53:42.040 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-04-29 11:53:42.042 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
+2026-04-29 11:53:42.043 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.ohgiraffers.stability.section01.exception.handler.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2026-04-29 11:53:42.043 [http-nio-8080-exec-2] ERROR [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] c.o.s.s.e.h.GlobalExceptionHandler - [s1][GlobalExceptionHandler] 예상하지 못한 오류 발생
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.ohgiraffers.stability.section02.logging.config.LoggingConfig$1.doFilterInternal(LoggingConfig.java:74)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-04-29 11:53:42.044 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-04-29 11:53:42.044 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ErrorResponse{errorCode='INTERNAL_SERVER_ERROR', message='서버 내부 오류가 발생했습니다.', timestamp=2026-04-29T1 (truncated)...]
+2026-04-29 11:53:42.045 [http-nio-8080-exec-2] WARN  [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-04-29 11:53:42.046 [http-nio-8080-exec-2] DEBUG [102cf39f] [GET] [/favicon.ico] [0:0:0:0:0:0:0:1] o.s.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-04-29 14:33:00.533 [HikariPool-1 housekeeper] WARN  [] [] [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h4m36s27ms732µs).
+2026-04-29 15:55:12.061 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-29 15:55:12.316 [tomcat-shutdown] INFO  [] [] [] [] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-29 15:55:12.333 [SpringApplicationShutdownHook] INFO  [] [] [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-29 15:55:12.342 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_book cascade 
+2026-04-29 15:55:12.355 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_loan cascade 
+2026-04-29 15:55:12.359 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_member cascade 
+2026-04-29 15:55:12.360 [SpringApplicationShutdownHook] DEBUG [] [] [] [] org.hibernate.SQL - 
+    drop table if exists tbl_review cascade 
+2026-04-29 15:55:12.384 [SpringApplicationShutdownHook] WARN  [] [] [] [] o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2026-04-29 15:55:12.385 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-29 15:55:12.392 [SpringApplicationShutdownHook] INFO  [] [] [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
